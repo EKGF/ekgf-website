@@ -113,6 +113,24 @@ export default function ResourcesPage() {
                 </CardHeader>
               </Card>
             </a>
+            <a
+              href="https://ekgf.github.io/grapharch/"
+              className="group"
+            >
+              <Card className="h-full transition-all hover:shadow-lg hover:-translate-y-1">
+                <CardHeader>
+                  <FileText className="h-8 w-8 text-[#ff6f00] mb-2" />
+                  <CardTitle className="group-hover:text-[#4051b5]">
+                    GraphArch
+                  </CardTitle>
+                  <CardDescription>
+                    Publish ontology, SHACL, and SKOS documentation as
+                    websites and PDFs directly from your sources.
+                  </CardDescription>
+                  <ExternalLink className="h-4 w-4 ml-auto text-muted-foreground" />
+                </CardHeader>
+              </Card>
+            </a>
           </div>
         </section>
 
