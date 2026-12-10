@@ -30,35 +30,25 @@ Put an EKG in front of your enterprise: a virtual semantic and operational layer
 
 Explore principles, methods, and work products to build governed enterprise knowledge graphs and keep GenAI grounded in context
 
-### Use Case Tree Method
+### [Use Case Tree Method](https://method.ekgf.org/)
 
 A comprehensive method to develop an Enterprise Knowledge Graph through use case trees and structured implementation.
 
-[Explore Use Case Tree Method](https://method.ekgf.org/)
-
-### EKG Catalog
+### [EKG Catalog](https://catalog.ekgf.org/use-case/client-360/)
 
 Browse the catalog of EKG components, patterns, and best practices for building knowledge graphs.
 
-[Explore EKG Catalog](https://catalog.ekgf.org/use-case/client-360/)
-
-### Maturity Model
+### [Maturity Model](https://maturity.ekgf.org/)
 
 Assess and improve your EKG implementation with our comprehensive maturity assessment framework.
 
-[Explore Maturity Model](https://maturity.ekgf.org/)
-
-### Principles & Manifesto
+### [Principles & Manifesto](https://principles.ekgf.org/principle/#10-principles)
 
 Core principles and manifesto for Enterprise Knowledge Graphs, guiding strategic implementation.
 
-[Explore Principles & Manifesto](https://principles.ekgf.org/principle/#10-principles)
-
-### Data Product Ontology
+### [Data Product Ontology](https://ekgf.org/dprod)
 
 OMG standard for describing Data Products using W3C technologies, enabling decentralized data architectures.
-
-[Explore Data Product Ontology](https://ekgf.org/dprod)
 
 
 

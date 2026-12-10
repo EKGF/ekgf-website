@@ -47,6 +47,8 @@ def main():
     assert home.count("project-card-icon") >= 10
     assert (site / "brand/omg.svg").is_file()
     assert (site / "brand/roboto.ttf").is_file()
+    for icon in ("trending-up", "lightbulb", "quote"):
+        assert (site / f"brand/{icon}.svg").is_file()
 
     contact = (site / "contact/index.html").read_text(encoding="utf-8")
     assert 'href="mailto:contact@ekgf.org"' in contact

@@ -201,3 +201,103 @@ body.theme-repository {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Navigation lists do not inherit the spacing between prose list items. */
+.repository-tabs .primary-navigation li + li {
+  margin-top: 0;
+}
+
+.project-section:has(#documentation--resources, #testimonials) h2 {
+  font-size: clamp(1.875rem, 3vw, 2.25rem);
+  line-height: 1.2;
+  margin-bottom: 0;
+}
+
+.project-section:has(#documentation--resources, #testimonials) .project-container > p {
+  font-size: 1.125rem;
+  line-height: 1.55;
+  margin-bottom: 1.5rem;
+}
+
+.project-section:has(#documentation--resources) .project-card {
+  position: relative;
+  border: 2px solid var(--line);
+}
+
+.project-section:has(#documentation--resources) .project-card h3,
+.project-section:has(#documentation--resources) .project-card h3 a {
+  color: var(--ink);
+  font-size: 1.25rem;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.project-section:has(#documentation--resources) .project-card h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.project-section:has(#documentation--resources) .project-card-icon {
+  display: grid;
+  place-items: center;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #4051b5, #303f9f);
+}
+
+.project-section:has(#documentation--resources) .project-card-icon svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.project-card:has(#maturity-model) .project-card-icon {
+  --card-icon: url("brand/trending-up.svg");
+}
+
+.project-card:has(#principles--manifesto) .project-card-icon {
+  --card-icon: url("brand/lightbulb.svg");
+}
+
+.project-card:has(:is(#maturity-model, #principles--manifesto)) .project-card-icon svg {
+  display: none;
+}
+
+.project-card:has(:is(#maturity-model, #principles--manifesto)) .project-card-icon::before,
+.project-section:has(#testimonials) blockquote::before {
+  content: "";
+  width: 1.5rem;
+  height: 1.5rem;
+  background: currentColor;
+  mask: var(--card-icon) center / contain no-repeat;
+}
+
+.project-section:has(#testimonials) blockquote::before {
+  --card-icon: url("brand/quote.svg");
+  margin-bottom: 1rem;
+}
+
+.project-section:has(#testimonials) .project-card > p {
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.project-section:has(#testimonials) .project-card blockquote p {
+  color: var(--ink);
+  line-height: 1.625;
+}
+
+.project-section:has(#what-is-an-enterprise-knowledge-graph-ekg) p {
+  font-size: 1.125rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.project-section:has(#what-is-an-enterprise-knowledge-graph-ekg) a {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.project-section:has(#what-is-an-enterprise-knowledge-graph-ekg) a:hover {
+  text-decoration: underline;
+}
