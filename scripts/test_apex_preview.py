@@ -1,0 +1,41 @@
+"""Check the routes and core content in a built GraphArch apex preview."""
+
+from pathlib import Path
+import sys
+
+
+def main():
+    site = Path(sys.argv[1])
+    for route in (
+        "",
+        "about",
+        "catalog",
+        "contact",
+        "maturity",
+        "membership",
+        "method",
+        "principles",
+        "quadrants",
+        "resources",
+        "team",
+    ):
+        html = (site / route / "index.html").read_text(encoding="utf-8")
+        assert 'name="generator" content="GraphArch"' in html, route
+        assert "<h1" in html, route
+
+    home = (site / "index.html").read_text(encoding="utf-8")
+    for marker in (
+        "project-hero-landing",
+        "project-card",
+        "Testimonials",
+        'href="membership/"',
+        'href="https://method.ekgf.org/"',
+    ):
+        assert marker in home, marker
+
+    contact = (site / "contact/index.html").read_text(encoding="utf-8")
+    assert 'href="mailto:contact@ekgf.org"' in contact
+
+
+if __name__ == "__main__":
+    main()
