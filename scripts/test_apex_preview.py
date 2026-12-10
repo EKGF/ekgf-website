@@ -40,6 +40,11 @@ def main():
     ):
         assert marker in home, marker
 
+    assert (site / "brand/ekgf-logo-symbol.svg").is_file()
+    styles = (site / "style.css").read_text(encoding="utf-8")
+    assert ".project-hero-landing" in styles and "#303f9f" in styles
+    assert "#ff6f00" in styles
+
     contact = (site / "contact/index.html").read_text(encoding="utf-8")
     assert 'href="mailto:contact@ekgf.org"' in contact
 

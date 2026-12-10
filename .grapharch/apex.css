@@ -1,0 +1,65 @@
+
+/* EKGF apex branding, layered over GraphArch's single-row site shell. */
+.repository-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.repository-wordmark::before {
+  content: "";
+  width: 1.7rem;
+  height: 1.7rem;
+  background: url("brand/ekgf-logo-symbol.svg") center / contain no-repeat;
+}
+
+.repository-frame:has(.project-hero-landing) {
+  display: block;
+  max-width: none;
+  padding-inline: 0;
+}
+
+.repository-frame:has(.project-hero-landing) .repository-content {
+  padding-top: 0;
+}
+
+.project-hero-landing {
+  padding: clamp(4rem, 8vw, 8rem) 1.5rem;
+  background: linear-gradient(135deg, #303f9f, #4051b5 55%, #5c6bc0);
+}
+
+.repository-content .project-hero-landing h1 {
+  color: #fff;
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.project-hero-landing p {
+  color: #fff;
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  max-width: 54rem;
+  margin-inline: auto;
+}
+
+.project-hero-landing p:first-of-type {
+  font-weight: 650;
+  margin-bottom: 0.75rem;
+}
+
+.project-hero-landing .project-actions > a:first-child {
+  background: #ff6f00;
+  color: #1b1420;
+  font-weight: 700;
+}
+
+.project-hero-landing .project-actions > a + a {
+  background: transparent;
+  border-color: #fff;
+  color: #fff;
+  font-weight: 700;
+}
+
+.repository-content:has(.project-hero-landing) .project-section > .project-container {
+  max-width: 74rem;
+}

@@ -1,5 +1,9 @@
 ---
 nav_exclude: true
+layout: home
+hide:
+  - navigation
+  - toc
 grapharch:
   hero: landing
   feature_sections:

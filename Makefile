@@ -7,3 +7,6 @@ apex-preview:
 		--source . --definitions .grapharch/apex.ttl \
 		--project urn:ekgf:apex --target urn:ekgf:apex:site \
 		--output-root "$(OUTPUT_ROOT)"
+	cat .grapharch/apex.css >> "$(OUTPUT_ROOT)/site/style.css"
+	mkdir -p "$(OUTPUT_ROOT)/site/brand"
+	cp public/ekgf-logo-symbol.svg "$(OUTPUT_ROOT)/site/brand/"
