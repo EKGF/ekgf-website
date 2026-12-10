@@ -7,7 +7,14 @@ hide:
 grapharch:
   hero: landing
   feature_sections:
-    - documentation-and-resources
+    - documentation--resources
+    - testimonials
+  card_icons:
+    use-case-tree-method: {name: book-open, tone: primary}
+    ekg-catalog: {name: database, tone: primary}
+    maturity-model: {name: layers, tone: primary}
+    principles--manifesto: {name: sparkles, tone: primary}
+    data-product-ontology: {name: network, tone: primary}
 ---
 
 # Enterprise Knowledge Graph
@@ -19,7 +26,7 @@ Put an EKG in front of your enterprise: a virtual semantic and operational layer
 [Explore the Method](https://method.ekgf.org/)
 [Join the Community](membership/index.md)
 
-## Documentation and Resources
+## Documentation & Resources
 
 Explore principles, methods, and work products to build governed enterprise knowledge graphs and keep GenAI grounded in context
 
@@ -59,43 +66,38 @@ OMG standard for describing Data Products using W3C technologies, enabling decen
 
 What community leaders and practitioners say about EKGF
 
+### [Dennis E. Wisnosky](https://en.wikipedia.org/wiki/Dennis_E._Wisnosky)
+
 > “The development of a collaborative environment is one of the principle operational goals of the EKG Foundation.”
 
-[Dennis E. Wisnosky](https://en.wikipedia.org/wiki/Dennis_E._Wisnosky)
-
-CO-FOUNDER, EKG FOUNDATION
-
-FORMER CTO U.S. DEPARTMENT OF DEFENSE
-
+CO-FOUNDER, EKG FOUNDATION  
+FORMER CTO U.S. DEPARTMENT OF DEFENSE  
 FIBO PROCESS OWNER
+
+### Jacobus Geluk
 
 > “Data fragmentation has become a significant liability for firms who wind up spending countless hours and significant money moving data from one plane to another and reconciling data meaning. The more cost-effective approach is to adopt semantic standards that are designed to resolve and map data in a uniform way across all data pipelines.”
 
-Jacobus Geluk
-
-FOUNDER, EKGF
-
-CTO AT AGNOS.AI
-
+FOUNDER, EKGF  
+CTO AT AGNOS.AI  
 FORMER FELLOW ARCHITECT AT BNY MELLON
+
+### Michael Atkin
 
 > “The Foundation is defining a set of standard criteria for evaluating capability readiness in EKG environments. We are working on the construction of a master portal of published ontologies, use cases, and other resources needed for sustainable knowledge graph operations.”
 
-Michael Atkin
-
-CO-FOUNDER, EKGF
-
+CO-FOUNDER, EKGF  
 CO-FOUNDER AND FORMER CEO OF EDM COUNCIL
+
+### Community member
 
 > “EKG methods and reusable artifacts help teams move from experiments to repeatable knowledge-powered delivery.”
 
-Community member
-
 EKGF
 
-> “Standards-first collaboration creates shared meaning across organizations—and makes knowledge graphs sustainable.”
+### Working group participant
 
-Working group participant
+> “Standards-first collaboration creates shared meaning across organizations—and makes knowledge graphs sustainable.”
 
 EKGF
 

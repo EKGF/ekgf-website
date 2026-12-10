@@ -9,4 +9,4 @@ apex-preview:
 		--output-root "$(OUTPUT_ROOT)"
 	cat .grapharch/apex.css >> "$(OUTPUT_ROOT)/site/style.css"
 	mkdir -p "$(OUTPUT_ROOT)/site/brand"
-	cp public/ekgf-logo-symbol.svg "$(OUTPUT_ROOT)/site/brand/"
+	cp .grapharch/brand/* "$(OUTPUT_ROOT)/site/brand/"

@@ -44,6 +44,9 @@ def main():
     styles = (site / "style.css").read_text(encoding="utf-8")
     assert ".project-hero-landing" in styles and "#303f9f" in styles
     assert "#ff6f00" in styles
+    assert home.count("project-card-icon") >= 10
+    assert (site / "brand/omg.svg").is_file()
+    assert (site / "brand/roboto.ttf").is_file()
 
     contact = (site / "contact/index.html").read_text(encoding="utf-8")
     assert 'href="mailto:contact@ekgf.org"' in contact

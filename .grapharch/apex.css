@@ -63,3 +63,141 @@
 .repository-content:has(.project-hero-landing) .project-section > .project-container {
   max-width: 74rem;
 }
+
+@font-face {
+  font-family: Roboto;
+  src: url("brand/roboto.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+body.theme-repository {
+  --ink: #333;
+  --muted: #62626d;
+  --accent: #4051b5;
+  font-family: Roboto, Arial, sans-serif;
+}
+
+.repository-topbar {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  min-height: 5rem;
+  height: auto;
+  column-gap: clamp(1.25rem, 3vw, 3rem);
+}
+
+.repository-wordmark {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: -0.06em;
+}
+
+.repository-tabs .primary-navigation > ul {
+  align-items: center;
+  gap: clamp(0.85rem, 2vw, 2rem);
+}
+
+.repository-tabs .primary-navigation a {
+  padding-block: 0.65rem;
+  border: 0;
+  line-height: 1.25;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+@media (min-width: 1050px) {
+  .repository-controls::after {
+    content: "";
+    width: 12rem;
+    height: 1.65rem;
+    background: url("brand/omg.svg") center / contain no-repeat;
+  }
+}
+
+.project-hero-landing {
+  background:
+    linear-gradient(to top, #fff8, transparent 49%),
+    linear-gradient(135deg, #303f9f, #4051b5 65%, #5c6bc0);
+}
+
+.repository-content .project-hero-landing h1 {
+  letter-spacing: -0.025em;
+}
+
+.project-hero-landing p {
+  max-width: 57rem;
+}
+
+.project-hero-landing .project-actions > a:first-child {
+  color: #fff;
+}
+
+.project-section:has(#documentation--resources) > .project-container,
+.project-section:has(#testimonials) > .project-container {
+  max-width: 93rem;
+}
+
+.project-section:has(#documentation--resources, #testimonials) .project-container > p {
+  text-align: center;
+  max-width: 48rem;
+  margin-inline: auto;
+  color: var(--muted);
+}
+
+.project-section:has(#documentation--resources) .project-card-icon {
+  background: #39459f;
+  color: #fff;
+  width: 3rem;
+  height: 3rem;
+}
+
+.project-section:has(#testimonials, #what-is-an-enterprise-knowledge-graph-ekg) {
+  background: #f8f8f9;
+}
+
+.project-section:has(#testimonials) .project-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+}
+
+.project-section:has(#testimonials) blockquote {
+  order: -1;
+  margin: 0 0 1.25rem;
+  padding: 0 0 1.25rem;
+  border: 0;
+  border-bottom: 1px solid #dedee4;
+  border-radius: 0;
+  background: transparent;
+}
+
+.project-section:has(#testimonials) blockquote::before {
+  content: open-quote;
+  display: block;
+  color: #5963ae;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.project-section:has(#what-is-an-enterprise-knowledge-graph-ekg) {
+  text-align: center;
+}
+
+.project-section:has(#what-is-an-enterprise-knowledge-graph-ekg) p {
+  max-width: 48rem;
+  margin-inline: auto;
+  color: var(--muted);
+}
+
+@media (min-width: 1250px) {
+  .project-section:has(#documentation--resources) > .project-container {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .project-section:has(#testimonials) > .project-container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
