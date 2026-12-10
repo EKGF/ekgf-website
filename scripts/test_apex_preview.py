@@ -50,6 +50,11 @@ def main():
     for icon in ("trending-up", "lightbulb", "quote"):
         assert (site / f"brand/{icon}.svg").is_file()
 
+    quadrants = (site / "quadrants/index.html").read_text(encoding="utf-8")
+    assert 'class="ekgf-quadrants"' in quadrants
+    for label in ("Method", "Capability Components", "Principles", "Maturity"):
+        assert f'aria-label="{label}"' in quadrants
+
     contact = (site / "contact/index.html").read_text(encoding="utf-8")
     assert 'href="mailto:contact@ekgf.org"' in contact
 

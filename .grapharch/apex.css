@@ -301,3 +301,40 @@ body.theme-repository {
 .project-section:has(#what-is-an-enterprise-knowledge-graph-ekg) a:hover {
   text-decoration: underline;
 }
+
+.ekgf-quadrants {
+  width: 100%;
+  height: auto;
+  max-width: 80rem;
+  text-anchor: middle;
+}
+
+.ekgf-quadrants text {
+  stroke: none;
+  pointer-events: none;
+}
+
+.ekgf-quadrants a:hover rect,
+.ekgf-quadrants a:focus rect {
+  fill: #eef0fb;
+}
+
+.ekgf-quadrants a:hover .quadrant-title,
+.ekgf-quadrants a:focus .quadrant-title {
+  fill: #4051b5;
+}
+
+
+.repository-frame:has(.ekgf-quadrants) {
+  max-width: 86rem;
+}
+
+.repository-content:has(.ekgf-quadrants) > main > article > :is(h1, h2, p, ul) {
+  max-width: 50rem;
+  margin-inline: auto;
+}
+
+.repository-content:has(.ekgf-quadrants) > main > article > h1,
+.repository-content:has(.ekgf-quadrants) > main > article > h1 + p {
+  text-align: center;
+}

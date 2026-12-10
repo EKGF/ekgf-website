@@ -1,32 +1,16 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # The EKG Quadrants
 
 A compact way to understand how EKGF’s resources fit together.
 
 ## The EKG quadrants diagram
 
-### Method
-
-A practical method to develop an EKG using the Use Case Tree.
-
-[Learn more](https://method.ekgf.org)
-
-### Capability Components
-
-Reusable capability components and patterns for your EKG.
-
-[Learn more](https://catalog.ekgf.org/use-case/client-360/)
-
-### Principles
-
-Guiding principles and manifesto for enterprise knowledge graphs.
-
-[Learn more](https://principles.ekgf.org/principle/#10-principles)
-
-### Maturity
-
-Assess your current state and plan pragmatic next steps.
-
-[Learn more](https://maturity.ekgf.org)
+![The Use Case Tree connects Method, Capability Components, Principles, and Maturity.](assets/ekg-quadrants.svg "grapharch:interactive-svg")
 
 Want a quick overview? Start at [the Method](../method/index.md) and use the other quadrants to enrich (Catalog), guide (Principles), and improve (Maturity) your implementation.
 

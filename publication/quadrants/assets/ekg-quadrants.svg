@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" class="ekgf-quadrants" font-family="Roboto, sans-serif" text-anchor="middle" role="group" aria-label="The EKG quadrants">
+  <defs><clipPath id="quadrants-frame"><rect x="55" y="30" width="840" height="480" rx="8"/></clipPath></defs>
+  <g clip-path="url(#quadrants-frame)" stroke="#d8d8df" fill="#fff">
+    <a href="https://method.ekgf.org" aria-label="Method">
+      <rect x="55" y="30" width="420" height="240"/>
+      <text x="265" y="134" class="quadrant-title" fill="#333" font-size="24" font-weight="700" stroke="none">Method</text>
+      <text x="265" y="163" class="quadrant-description" fill="#62626d" font-size="17" stroke="none">A practical method to develop<tspan x="265" dy="22">an EKG using the Use Case Tree.</tspan></text>
+    </a>
+    <a href="https://catalog.ekgf.org/use-case/client-360/" aria-label="Capability Components">
+      <rect x="475" y="30" width="420" height="240"/>
+      <text x="685" y="134" class="quadrant-title" fill="#333" font-size="24" font-weight="700" stroke="none">Capability Components</text>
+      <text x="685" y="163" class="quadrant-description" fill="#62626d" font-size="17" stroke="none">Reusable capability components<tspan x="685" dy="22">and patterns for your EKG.</tspan></text>
+    </a>
+    <a href="https://principles.ekgf.org/principle/#10-principles" aria-label="Principles">
+      <rect x="55" y="270" width="420" height="240"/>
+      <text x="265" y="374" class="quadrant-title" fill="#333" font-size="24" font-weight="700" stroke="none">Principles</text>
+      <text x="265" y="403" class="quadrant-description" fill="#62626d" font-size="17" stroke="none">Guiding principles and manifesto<tspan x="265" dy="22">for enterprise knowledge graphs.</tspan></text>
+    </a>
+    <a href="https://maturity.ekgf.org" aria-label="Maturity">
+      <rect x="475" y="270" width="420" height="240"/>
+      <text x="685" y="374" class="quadrant-title" fill="#333" font-size="24" font-weight="700" stroke="none">Maturity</text>
+      <text x="685" y="403" class="quadrant-description" fill="#62626d" font-size="17" stroke="none">Assess your current state and<tspan x="685" dy="22">plan pragmatic next steps.</tspan></text>
+    </a>
+  </g>
+  <rect x="55" y="30" width="840" height="480" rx="8" fill="none" stroke="#d8d8df" pointer-events="none"/>
+  <g class="quadrant-axis" fill="#62626d" font-size="12" font-weight="700" letter-spacing="2.6" stroke="none">
+    <text x="265" y="16">HOW</text>
+    <text x="685" y="16">WHAT</text>
+    <text transform="translate(30 150) rotate(-90)">HOW</text>
+    <text transform="translate(30 390) rotate(-90)">WHY</text>
+    <text x="685" y="545">IMPROVE</text>
+  </g>
+  <g pointer-events="none">
+    <circle cx="475" cy="270" r="44" fill="#fff" stroke="#ccc"/>
+    <text x="475" y="266" class="quadrant-center-label" fill="#4051b5" font-size="11" font-weight="700" stroke="none">USE CASE</text>
+    <text x="475" y="285" class="quadrant-center-name" fill="#333" font-size="17" font-weight="900" stroke="none">TREE</text>
+  </g>
+</svg>
