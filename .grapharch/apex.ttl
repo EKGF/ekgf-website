@@ -23,5 +23,7 @@
 <urn:ekgf:apex:scope> a ga:Scope .
 
 <urn:ekgf:apex:profile> a ga:Profile ;
-    ga:theme ga:EkgfTheme ;
+    ga:theme ga:ReaderTheme ;
+    ga:siteFooter <https://ekgf.org/ontology/grapharch/theme/ekgf#footer> ;
+    ga:omitChapter ga:RepositoryChapter ;
     ga:layout "documentation" .

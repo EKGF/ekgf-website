@@ -1,6 +1,7 @@
 """Check the routes and core content in a built GraphArch apex preview."""
 
 from pathlib import Path
+import re
 import sys
 
 
@@ -22,6 +23,12 @@ def main():
         html = (site / route / "index.html").read_text(encoding="utf-8")
         assert 'name="generator" content="GraphArch"' in html, route
         assert "<h1" in html, route
+        assert not re.search(r'<header[^>]*umbrella-header', html), route
+        nav = re.search(r'<nav class="primary-navigation"[^>]*>(.*?)</nav>', html)
+        assert nav, route
+        assert re.findall(r'<a[^>]*>([^<]+)</a>', nav[1]) == [
+            "About", "Quadrants", "Resources", "Membership", "Contact"
+        ], route
 
     home = (site / "index.html").read_text(encoding="utf-8")
     for marker in (
