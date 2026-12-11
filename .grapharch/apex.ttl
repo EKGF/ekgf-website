@@ -25,4 +25,14 @@
 <urn:ekgf:apex:profile> a ga:Profile ;
     ga:theme ga:EkgfSiteTheme ;
     ga:omitChapter ga:RepositoryChapter ;
-    ga:layout "documentation" .
+    ga:layout "documentation" ;
+    ga:siteSearch false ;
+    ga:externalRedirect <urn:ekgf:apex:redirect:method>, <urn:ekgf:apex:redirect:catalog>,
+        <urn:ekgf:apex:redirect:maturity>, <urn:ekgf:apex:redirect:principles> .
+
+# The work products have their own sites; their former ekgf.org routes
+# redirect there, as the Next.js site did.
+<urn:ekgf:apex:redirect:method> ga:redirectRoute "method" ; ga:url "https://method.ekgf.org" .
+<urn:ekgf:apex:redirect:catalog> ga:redirectRoute "catalog" ; ga:url "https://catalog.ekgf.org/use-case/client-360/" .
+<urn:ekgf:apex:redirect:maturity> ga:redirectRoute "maturity" ; ga:url "https://maturity.ekgf.org" .
+<urn:ekgf:apex:redirect:principles> ga:redirectRoute "principles" ; ga:url "https://principles.ekgf.org/principle/#10-principles" .

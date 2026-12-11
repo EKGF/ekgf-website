@@ -12,7 +12,7 @@ A compact way to understand how EKGF’s resources fit together.
 
 ![The Use Case Tree connects Method, Capability Components, Principles, and Maturity.](assets/ekg-quadrants.svg "grapharch:interactive-svg")
 
-Want a quick overview? Start at [the Method](../method/index.md) and use the other quadrants to enrich (Catalog), guide (Principles), and improve (Maturity) your implementation.
+Want a quick overview? Start at [the Method](https://method.ekgf.org) and use the other quadrants to enrich (Catalog), guide (Principles), and improve (Maturity) your implementation.
 
 ## Why “quadrants”?
 

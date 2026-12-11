@@ -1,20 +1,35 @@
+---
+title: About
+grapharch:
+  frame: marketing
+  section_styles:
+    about-ekgf: {columns: 2, lists: plain, card_actions: links}
+    what-we-do: {arrangement: prose}
+    get-involved: {surface: muted}
+  card_icons:
+    our-organization: {name: building-2, tone: primary}
+    our-mission: {name: target, tone: accent}
+    community: {name: users, tone: primary}
+    collaboration: {name: handshake, tone: accent}
+---
+
 # About EKGF
 
 The Enterprise Knowledge Graph Forum (EKGF) is an initiative under the Object Management Group® (OMG®), established to advance Enterprise Knowledge Graphs (EKGs) as a governed semantic layer—so GenAI and people can operate with shared meaning, trusted facts, and safe access.
 
 We were founded by industry practitioners who wanted a simple outcome: make Enterprise Knowledge Graph work easier in the real world. Inside OMG, we deliver that through a two-track model—so you can participate at the level that fits your organization.
 
-## EKGF Managed Community (the main community)
+### EKGF Managed Community (the main community)
 
 This is the outward-facing home for members and practitioners. It’s where most collaboration happens and where the bulk of EKGF work products are developed.
 
-For the authoritative definition and guidance on EKG, start with [EKG Principles](../principles/index.md).
+For the authoritative definition and guidance on EKG, start with [EKG Principles](https://principles.ekgf.org/principle/#10-principles).
 
 [View the EKGF Managed Community listing at OMG](https://www.omg.org/communities/enterprise-knowledge-graph-forum.htm)
 
 - Practical guidance and reusable patterns
 - Reusable artifacts and reference materials
-- Work products like the [Principles](../principles/index.md), [Method](../method/index.md), [Maturity Model](../maturity/index.md), [Catalog](../catalog/index.md), and [DPROD](https://ekgf.org/dprod/)
+- Work products like the [Principles](https://principles.ekgf.org/principle/#10-principles), [Method](https://method.ekgf.org), [Maturity Model](https://maturity.ekgf.org), [Catalog](https://catalog.ekgf.org/use-case/client-360/), and [DPROD](https://ekgf.org/dprod/)
 
 ### EKG Platform Task Force (EKGPTF) (standards track)
 
@@ -61,14 +76,12 @@ We emphasize quality, provenance, and governance—because the value of an EKG (
 
 ## EKGF within OMG
 
-EKGF is an initiative under the [Object Management Group (OMG)](https://omg.org). EKGF is an OMG Managed Community, and we work closely with the Enterprise Knowledge Graph Platform Task Force (EKGPTF) on formal standardization matters—while the bulk of day-to-day collaboration continues within the EKGF community.
+EKGF is an initiative under the [**Object Management Group (OMG)**](https://omg.org). EKGF is an OMG Managed Community, and we work closely with the Enterprise Knowledge Graph Platform Task Force (EKGPTF) on formal standardization matters—while the bulk of day-to-day collaboration continues within the EKGF community.
 
-### Get Involved
+## Get Involved
 
 Join our community and contribute to the advancement of enterprise knowledge graphs.
 
 [Contact Us](../contact/index.md)
-
 [Meet the team](../team/index.md)
-
-[GitHub](https://github.com/EKGF)
+[:octicons-mark-github-16: GitHub](https://github.com/EKGF)
