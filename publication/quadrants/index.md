@@ -1,7 +1,6 @@
 ---
-hide:
-  - navigation
-  - toc
+grapharch:
+  frame: marketing
 ---
 
 # The EKG Quadrants
