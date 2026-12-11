@@ -8,12 +8,15 @@ grapharch:
   hero: landing
   feature_sections:
     - documentation--resources
+  testimonial_sections:
     - testimonials
+  closing_sections:
+    - what-is-an-enterprise-knowledge-graph-ekg
   card_icons:
     use-case-tree-method: {name: book-open, tone: primary}
     ekg-catalog: {name: database, tone: primary}
-    maturity-model: {name: layers, tone: primary}
-    principles--manifesto: {name: sparkles, tone: primary}
+    maturity-model: {name: trending-up, tone: primary}
+    principles--manifesto: {name: lightbulb, tone: primary}
     data-product-ontology: {name: network, tone: primary}
 ---
 

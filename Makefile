@@ -7,6 +7,3 @@ apex-preview:
 		--source . --definitions .grapharch/apex.ttl \
 		--project urn:ekgf:apex --target urn:ekgf:apex:site \
 		--output-root "$(OUTPUT_ROOT)"
-	cat .grapharch/apex.css >> "$(OUTPUT_ROOT)/site/style.css"
-	mkdir -p "$(OUTPUT_ROOT)/site/brand"
-	cp .grapharch/brand/* "$(OUTPUT_ROOT)/site/brand/"
