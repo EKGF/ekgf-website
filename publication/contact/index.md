@@ -3,25 +3,29 @@ title: Contact
 grapharch:
   frame: marketing
   section_styles:
-    get-in-touch: {arrangement: lead, card_actions: links, intro: centered}
-    send-us-a-message: {card_actions: buttons}
-    looking-for-documentation: {surface: accent}
+    get-in-touch:
+      { arrangement: lead, card_actions: links, intro: centered }
+    send-us-a-message: { card_actions: buttons }
+    looking-for-documentation: { surface: accent }
   card_icons:
-    email: {name: mail, tone: primary}
-    initiative-under-omg: {name: map-pin, tone: primary}
-    leadership-team: {name: users, tone: primary}
-    ekg_foundation: {name: twitter, tone: muted}
-    ekgf: {name: linkedin, tone: muted}
-    github: {name: github, tone: muted}
+    email: { name: mail, tone: primary }
+    initiative-under-omg: { name: map-pin, tone: primary }
+    leadership-team: { name: users, tone: primary }
+    ekg_foundation: { name: twitter, tone: muted }
+    ekgf: { name: linkedin, tone: muted }
+    github: { name: github, tone: muted }
 ---
 
 # Get in Touch
 
-Have questions about Enterprise Knowledge Graphs, governed access, or safe GenAI? We are here to help.
+Have questions about Enterprise Knowledge Graphs, governed access, or
+safe GenAI? We are here to help.
 
 ### Send us a message
 
-Write to the EKGF team at [contact@ekgf.org](mailto:contact@ekgf.org) with your name, the subject you would like to discuss and your question. We read every message and reply by email.
+Write to the EKGF team at [contact@ekgf.org](mailto:contact@ekgf.org)
+with your name, the subject you would like to discuss and your
+question. We read every message and reply by email.
 
 [Send us a message](mailto:contact@ekgf.org)
 

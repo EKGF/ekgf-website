@@ -3,21 +3,23 @@ title: Resources
 grapharch:
   frame: marketing
   section_styles:
-    documentation: {columns: 3, card_links: marked}
-    community: {columns: 1, card_actions: buttons}
-    need-help: {surface: accent}
+    documentation: { columns: 3, card_links: marked }
+    community: { columns: 1, card_actions: buttons }
+    need-help: { surface: accent }
   card_icons:
-    use-case-tree-method: {name: book-open, tone: primary}
-    ekg-catalog: {name: file-text, tone: accent}
-    maturity-model: {name: download, tone: primary}
-    principles--manifesto: {name: book-open, tone: accent}
-    data-product-ontology: {name: network, tone: primary}
-    grapharch: {name: file-text, tone: accent}
+    use-case-tree-method: { name: book-open, tone: primary }
+    ekg-catalog: { name: file-text, tone: accent }
+    maturity-model: { name: download, tone: primary }
+    principles--manifesto: { name: book-open, tone: accent }
+    data-product-ontology: { name: network, tone: primary }
+    grapharch: { name: file-text, tone: accent }
 ---
 
 # Resources
 
-Access our comprehensive documentation, tools, and community resources for building governed enterprise knowledge graphs and safe GenAI use cases.
+Access our comprehensive documentation, tools, and community resources
+for building governed enterprise knowledge graphs and safe GenAI use
+cases.
 
 ## Documentation
 
@@ -43,13 +45,15 @@ OMG standard for describing data products
 
 ### [GraphArch](https://ekgf.github.io/grapharch/)
 
-Publish ontology, SHACL, and SKOS documentation as websites and PDFs directly from your sources.
+Publish ontology, SHACL, and SKOS documentation as websites and PDFs
+directly from your sources.
 
 ## Community
 
 ### Connect with the Community
 
-Join discussions, ask questions, and share knowledge with other EKG practitioners.
+Join discussions, ask questions, and share knowledge with other EKG
+practitioners.
 
 [:octicons-mark-github-16: GitHub](https://github.com/EKGF)
 [Twitter](https://twitter.com/EKG_Foundation)
@@ -57,6 +61,7 @@ Join discussions, ask questions, and share knowledge with other EKG practitioner
 
 ## Need Help?
 
-Our team is here to support your governed EKG journey and safe GenAI adoption. Reach out with questions or feedback.
+Our team is here to support your governed EKG journey and safe GenAI
+adoption. Reach out with questions or feedback.
 
 [Contact Us](../contact/index.md)
