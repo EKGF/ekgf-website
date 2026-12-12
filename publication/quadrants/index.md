@@ -1,6 +1,13 @@
 ---
 grapharch:
   frame: marketing
+  section_styles:
+    the-ekg-quadrants: { intro: centered }
+    the-ekg-quadrants-diagram: { heading: hidden, text: caption }
+    why-quadrants: { width: half, lists: terms }
+    the-use-case-tree-at-the-center: { width: half }
+    how-to-use-this-map:
+      { columns: 2, heading: centered, surface: rule, cards: plain }
 ---
 
 # The EKG Quadrants
