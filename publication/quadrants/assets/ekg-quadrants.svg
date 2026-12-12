@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1424 816" class="ekgf-quadrants" font-family="Roboto, sans-serif" text-anchor="middle" role="group" aria-label="The EKG quadrants">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 1424 824" class="ekgf-quadrants ga-viewport-wide" font-family="Roboto, sans-serif" text-anchor="middle" role="group" aria-label="The EKG quadrants">
   <defs><clipPath id="quadrants-frame"><rect x="72" y="48" width="1280" height="720" rx="8"/></clipPath><filter id="quadrants-shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1" stdDeviation="1" flood-opacity=".05"/></filter></defs>
   <g clip-path="url(#quadrants-frame)" stroke="#ebebeb" fill="#fff">
     <a href="https://method.ekgf.org" aria-label="Method">
       <rect x="72" y="48" width="640" height="360"/>
-      <text x="392" y="202" class="quadrant-title" fill="#010101" fill-opacity=".72" font-size="24" font-weight="700" letter-spacing="-.6" stroke="none">Method</text>
+      <text x="392" y="202" class="quadrant-title" fill="#484848" font-size="24" font-weight="700" letter-spacing="-.6" stroke="none">Method</text>
       <text x="392" y="233" class="quadrant-description" fill="#71717a" font-size="16" font-weight="400" stroke="none">A practical method to<tspan x="392" dy="20">develop an EKG using the</tspan><tspan x="392" dy="20">Use Case Tree.</tspan></text>
     </a>
     <a href="https://catalog.ekgf.org/use-case/client-360/" aria-label="Capability Components">
       <rect x="712" y="48" width="640" height="360"/>
-      <text x="1032" y="202" class="quadrant-title" fill="#010101" fill-opacity=".72" font-size="24" font-weight="700" letter-spacing="-.6" stroke="none">Capability Components</text>
+      <text x="1032" y="202" class="quadrant-title" fill="#484848" font-size="24" font-weight="700" letter-spacing="-.6" stroke="none">Capability Components</text>
       <text x="1032" y="233" class="quadrant-description" fill="#71717a" font-size="16" font-weight="400" stroke="none">Reusable capability<tspan x="1032" dy="20">components and patterns</tspan><tspan x="1032" dy="20">for your EKG.</tspan></text>
     </a>
     <a href="https://principles.ekgf.org/principle/#10-principles" aria-label="Principles">
       <rect x="72" y="408" width="640" height="360"/>
-      <text x="392" y="562" class="quadrant-title" fill="#010101" fill-opacity=".72" font-size="24" font-weight="700" letter-spacing="-.6" stroke="none">Principles</text>
+      <text x="392" y="562" class="quadrant-title" fill="#484848" font-size="24" font-weight="700" letter-spacing="-.6" stroke="none">Principles</text>
       <text x="392" y="593" class="quadrant-description" fill="#71717a" font-size="16" font-weight="400" stroke="none">Guiding principles and<tspan x="392" dy="20">manifesto for enterprise</tspan><tspan x="392" dy="20">knowledge graphs.</tspan></text>
     </a>
     <a href="https://maturity.ekgf.org" aria-label="Maturity">
       <rect x="712" y="408" width="640" height="360"/>
-      <text x="1032" y="562" class="quadrant-title" fill="#010101" fill-opacity=".72" font-size="24" font-weight="700" letter-spacing="-.6" stroke="none">Maturity</text>
+      <text x="1032" y="562" class="quadrant-title" fill="#484848" font-size="24" font-weight="700" letter-spacing="-.6" stroke="none">Maturity</text>
       <text x="1032" y="593" class="quadrant-description" fill="#71717a" font-size="16" font-weight="400" stroke="none">Assess your current state<tspan x="1032" dy="20">and plan pragmatic next</tspan><tspan x="1032" dy="20">steps.</tspan></text>
     </a>
   </g>
   <rect x="72" y="48" width="1280" height="720" rx="8" fill="none" stroke="#d6d6d6" pointer-events="none"/>
-  <g class="quadrant-axis" fill="#71717a" fill-opacity=".6" font-size="10" font-weight="700" letter-spacing="3" stroke="none">
+  <g class="quadrant-axis" fill="#aaaaaf" font-size="10" font-weight="700" letter-spacing="3" stroke="none">
     <text x="393.5" y="19">HOW</text>
     <text x="1033.5" y="19">WHAT</text>
     <text transform="translate(28 229.5) rotate(-90)">HOW</text>
@@ -32,7 +32,7 @@
   </g>
   <g pointer-events="none">
     <circle cx="712" cy="408" r="64" fill="#fff" stroke="#d6d6d6" filter="url(#quadrants-shadow)"/>
-    <text x="712" y="404" class="quadrant-center-label" fill="#4051b5" font-size="12" font-weight="700" letter-spacing="-.6" stroke="none">USE CASE</text>
-    <text x="712" y="424" class="quadrant-center-name" fill="#010101" fill-opacity=".64" font-size="18" font-weight="900" stroke="none">TREE</text>
+    <text x="712" y="404" class="quadrant-center-label" fill="#404db5" font-size="12" font-weight="700" letter-spacing="-.6" stroke="none">USE CASE</text>
+    <text x="712" y="424" class="quadrant-center-name" fill="#5c5c5c" font-size="18" font-weight="900" stroke="none">TREE</text>
   </g>
 </svg>

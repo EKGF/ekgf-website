@@ -27,6 +27,7 @@
     ga:omitChapter ga:RepositoryChapter ;
     ga:layout "documentation" ;
     ga:siteSearch false ;
+    ga:headerSourceLink <https://github.com/EKGF> ;
     ga:externalRedirect <urn:ekgf:apex:redirect:method>, <urn:ekgf:apex:redirect:catalog>,
         <urn:ekgf:apex:redirect:maturity>, <urn:ekgf:apex:redirect:principles> .
 
