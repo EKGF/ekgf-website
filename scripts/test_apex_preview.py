@@ -48,6 +48,12 @@ def main():
     assert len(re.findall(r'<span[^>]*class="project-card-icon ', home)) == 10
     assert 'd="m22 7-8.5 8.5-5-5L2 17"' in home  # trending-up
     assert 'd="M9 18h6"' in home  # lightbulb
+    # Published at https://ekgf.org/: canonical links, a sitemap and the icon.
+    assert '<link rel="canonical" href="https://ekgf.org/">' in home
+    assert re.search(r'<link rel="icon" href="assets/image-[0-9a-f]+\.png">', home)
+    sitemap = (site / "sitemap.xml").read_text(encoding="utf-8")
+    for route in ("", "about/", "quadrants/", "resources/", "membership/", "contact/", "team/"):
+        assert f"<loc>https://ekgf.org/{route}</loc>" in sitemap, route
     styles = (site / "style.css").read_text(encoding="utf-8")
     assert "#ff6f00" in styles and "#303f9f" in styles
     assert (site / "brand/roboto.ttf").is_file()
