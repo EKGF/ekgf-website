@@ -6,76 +6,47 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
-  lint:
-    name: Lint
-    runs-on: ubuntu-latest
+  apex-build:
+    name: Build the apex preview
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v7
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v6
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
         with:
-          node-version: "20"
-          cache: "pnpm"
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Run ESLint
-        run: pnpm lint
-
-      - name: Check formatting
-        run: pnpm format:check
-
-      - name: Lint markdown
-        run: pnpm lint:md
-
-  build:
-    name: Build
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v6
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
+          persist-credentials: false
+      - name: Install the verified GraphArch release
+        id: grapharch
+        uses: EKGF/grapharch/.github/actions/grapharch@56ae65d5cd6639170f8030f86d22892db5bed200 # latest
         with:
-          node-version: "20"
-          cache: "pnpm"
+          mode: install
+          uml-renderer: "false"
+      - name: Build the apex site
+        env:
+          GRAPHARCH: ${{ steps.grapharch.outputs.binary-path }}
+        run: |
+          "$GRAPHARCH" publication build-site --strict=error --source . \
+            --definitions .grapharch/apex.ttl \
+            --project urn:ekgf:apex --target urn:ekgf:apex:site \
+            --output-root "$RUNNER_TEMP/apex" || exit 1
+      - name: Check the built apex
+        run: python3 -I scripts/test_apex_preview.py "$RUNNER_TEMP/apex/site"
 
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
-      - name: Build project
-        run: pnpm build
-
-  commitlint:
+  commit-messages:
     name: Validate Commit Messages
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.event_name == 'pull_request'
     steps:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-
-      - name: Setup pnpm
-        uses: pnpm/action-setup@v6
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: "20"
-          cache: "pnpm"
-
-      - name: Install dependencies
-        run: pnpm install --frozen-lockfile
-
+          persist-credentials: false
+      - name: Setup Cocogitto
+        uses: dataroadinc/github-actions/.github/actions/setup-cocogitto@v0.0.1
       - name: Validate commit messages
-        run: |
-          pnpm exec commitlint --from ${{ github.event.pull_request.base.sha }} --to ${{ github.event.pull_request.head.sha }} --verbose
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: cog check "$BASE_SHA..$HEAD_SHA" || exit 1
