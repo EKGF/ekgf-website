@@ -44,7 +44,9 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - name: Setup Cocogitto
-        uses: dataroadinc/github-actions/.github/actions/setup-cocogitto@v0.0.1
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cocogitto
       - name: Validate commit messages
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
