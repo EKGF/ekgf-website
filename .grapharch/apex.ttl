@@ -18,7 +18,8 @@
     ga:scope <urn:ekgf:apex:scope> ;
     ga:profile <urn:ekgf:apex:profile> ;
     ga:renderer ga:WebsiteRenderer ;
-    ga:destination "site" .
+    ga:destination "site" ;
+    ga:thisVersion <https://ekgf.org/> .
 
 <urn:ekgf:apex:scope> a ga:Scope .
 
@@ -28,6 +29,7 @@
     ga:layout "documentation" ;
     ga:siteSearch false ;
     ga:headerSourceLink <https://github.com/EKGF> ;
+    ga:favicon "assets/favicon.png" ;
     ga:externalRedirect <urn:ekgf:apex:redirect:method>, <urn:ekgf:apex:redirect:catalog>,
         <urn:ekgf:apex:redirect:maturity>, <urn:ekgf:apex:redirect:principles> .
 
