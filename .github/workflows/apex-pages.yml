@@ -1,0 +1,33 @@
+name: Apex Pages
+
+# The ekgf.org apex is built and deployed by EKGF/ekgf.github.io from this
+# repository's main branch. A change to the apex sources asks that repository
+# to publish again; without the token, its daily schedule picks the change up.
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "publication/**"
+      - ".grapharch/**"
+      - "scripts/test_apex_preview.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Ask EKGF/ekgf.github.io to publish the apex
+        env:
+          GH_TOKEN: ${{ secrets.EKGF_APEX_DISPATCH_TOKEN }}
+          SOURCE_REVISION: ${{ github.sha }}
+        run: |
+          if [[ -z "$GH_TOKEN" ]]; then
+            echo "::warning::EKGF_APEX_DISPATCH_TOKEN is not set; the apex publishes on its daily schedule"
+            exit 0
+          fi
+          gh api repos/EKGF/ekgf.github.io/dispatches \
+            -f event_type=ekgf-website-main \
+            -f "client_payload[revision]=$SOURCE_REVISION"
