@@ -32,7 +32,7 @@ def main():
         "project-card",
         "Testimonials",
         'href="membership/"',
-        'href="https://ekgf.org/method/"',
+        'href="method/"',
     ):
         assert marker in home, marker
 
@@ -99,7 +99,7 @@ def main():
         assert "ekgf.github.io/grapharch/\">GraphArch</a></li>" not in html, route
     about = (site / "about/index.html").read_text(encoding="utf-8")
     assert about.count('class="project-card-icon ') == 4
-    assert 'href="https://ekgf.org/method/"' in about
+    assert 'href="../method/"' in about
     assert "project-surface-muted" in about
     resources = (site / "resources/index.html").read_text(encoding="utf-8")
     assert resources.count('class="project-card-icon ') == 6
