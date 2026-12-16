@@ -26,26 +26,26 @@ Keep GenAI grounded in context for secure, high-quality decisions.
 
 Put an EKG in front of your enterprise: a virtual semantic and operational layer, composed on demand at query/execution time, that governs access to trusted facts and data products across all internal and relevant external systems.
 
-[Explore the Method](https://method.ekgf.org/)
+[Explore the Method](https://ekgf.org/method/)
 [Join the Community](membership/index.md)
 
 ## Documentation & Resources
 
 Explore principles, methods, and work products to build governed enterprise knowledge graphs and keep GenAI grounded in context
 
-### [Use Case Tree Method](https://method.ekgf.org/)
+### [Use Case Tree Method](https://ekgf.org/method/)
 
 A comprehensive method to develop an Enterprise Knowledge Graph through use case trees and structured implementation.
 
-### [EKG Catalog](https://catalog.ekgf.org/use-case/client-360/)
+### [EKG Catalog](https://ekgf.org/catalog/use-case/client-360/)
 
 Browse the catalog of EKG components, patterns, and best practices for building knowledge graphs.
 
-### [Maturity Model](https://maturity.ekgf.org/)
+### [Maturity Model](https://ekgf.org/maturity/)
 
 Assess and improve your EKG implementation with our comprehensive maturity assessment framework.
 
-### [Principles & Manifesto](https://principles.ekgf.org/principle/#10-principles)
+### [Principles & Manifesto](https://ekgf.org/principles/principle/#10-principles)
 
 Core principles and manifesto for Enterprise Knowledge Graphs, guiding strategic implementation.
 

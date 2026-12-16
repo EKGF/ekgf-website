@@ -33,17 +33,17 @@ where most collaboration happens and where the bulk of EKGF work
 products are developed.
 
 For the authoritative definition and guidance on EKG, start with
-[EKG Principles](https://principles.ekgf.org/principle/#10-principles).
+[EKG Principles](https://ekgf.org/principles/principle/#10-principles).
 
 [View the EKGF Managed Community listing at OMG](https://www.omg.org/communities/enterprise-knowledge-graph-forum.htm)
 
 - Practical guidance and reusable patterns
 - Reusable artifacts and reference materials
 - Work products like the
-  [Principles](https://principles.ekgf.org/principle/#10-principles),
-  [Method](https://method.ekgf.org),
-  [Maturity Model](https://maturity.ekgf.org),
-  [Catalog](https://catalog.ekgf.org/use-case/client-360/), and
+  [Principles](https://ekgf.org/principles/principle/#10-principles),
+  [Method](https://ekgf.org/method/),
+  [Maturity Model](https://ekgf.org/maturity/),
+  [Catalog](https://ekgf.org/catalog/use-case/client-360/), and
   [DPROD](https://ekgf.org/dprod/)
 
 ### EKG Platform Task Force (EKGPTF) (standards track)

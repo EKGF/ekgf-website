@@ -23,19 +23,19 @@ cases.
 
 ## Documentation
 
-### [Use Case Tree Method](https://method.ekgf.org)
+### [Use Case Tree Method](https://ekgf.org/method/)
 
 Complete methodology for EKG development
 
-### [EKG Catalog](https://catalog.ekgf.org/use-case/client-360/)
+### [EKG Catalog](https://ekgf.org/catalog/use-case/client-360/)
 
 Example Use Cases, Components, patterns, and implementation guidance
 
-### [Maturity Model](https://maturity.ekgf.org)
+### [Maturity Model](https://ekgf.org/maturity/)
 
 Assessment framework for EKG readiness
 
-### [Principles & Manifesto](https://principles.ekgf.org/principle/#10-principles)
+### [Principles & Manifesto](https://ekgf.org/principles/principle/#10-principles)
 
 Core principles for EKG data- & technology-architecture
 

@@ -32,7 +32,7 @@ def main():
         "project-card",
         "Testimonials",
         'href="membership/"',
-        'href="https://method.ekgf.org/"',
+        'href="https://ekgf.org/method/"',
     ):
         assert marker in home, marker
 
@@ -70,16 +70,10 @@ def main():
     assert "<form" not in contact
     assert "project-section-lead" in contact and "project-section-aside" in contact
 
-    # The work products live on their own sites; their old routes redirect.
-    for route, url in (
-        ("method", "https://method.ekgf.org/"),
-        ("catalog", "https://catalog.ekgf.org/use-case/client-360/"),
-        ("maturity", "https://maturity.ekgf.org/"),
-        ("principles", "https://principles.ekgf.org/principle/#10-principles"),
-    ):
-        html = (site / route / "index.html").read_text(encoding="utf-8")
-        assert f'<link rel="canonical" href="{url}">' in html, route
-        assert f'content="1;url={url}"' in html, route
+    # The work products are project sites under ekgf.org/<site>/; the apex
+    # must not render pages at their paths.
+    for route in ("method", "catalog", "maturity", "principles"):
+        assert not (site / route).exists(), route
 
     # Interior pages: the full-width marketing frame, production's header
     # controls and title format, and the ekgf.org footer.
@@ -105,7 +99,7 @@ def main():
         assert "ekgf.github.io/grapharch/\">GraphArch</a></li>" not in html, route
     about = (site / "about/index.html").read_text(encoding="utf-8")
     assert about.count('class="project-card-icon ') == 4
-    assert 'href="https://method.ekgf.org/"' in about
+    assert 'href="https://ekgf.org/method/"' in about
     assert "project-surface-muted" in about
     resources = (site / "resources/index.html").read_text(encoding="utf-8")
     assert resources.count('class="project-card-icon ') == 6
