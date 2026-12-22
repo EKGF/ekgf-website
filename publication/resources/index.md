@@ -27,7 +27,7 @@ cases.
 
 Complete methodology for EKG development
 
-### [EKG Catalog](https://ekgf.org/catalog/use-case/client-360/)
+### [EKG Catalog](https://ekgf.org/catalog/)
 
 Example Use Cases, Components, patterns, and implementation guidance
 
