@@ -37,7 +37,7 @@ Explore principles, methods, and work products to build governed enterprise know
 
 A comprehensive method to develop an Enterprise Knowledge Graph through use case trees and structured implementation.
 
-### [EKG Catalog](https://ekgf.org/catalog/use-case/client-360/)
+### [EKG Catalog](https://ekgf.org/catalog/)
 
 Browse the catalog of EKG components, patterns, and best practices for building knowledge graphs.
 

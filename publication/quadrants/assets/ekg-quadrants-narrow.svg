@@ -6,7 +6,7 @@
       <text x="90" y="98.0" class="quadrant-title" fill="#484848" font-size="20" font-weight="700" letter-spacing="-.5" stroke="none"><tspan x="90" dy="0">Method</tspan></text>
       <text x="90" y="126.0" class="quadrant-description" fill="#71717a" font-size="14" font-weight="400" stroke="none"><tspan x="90" dy="0">A practical method</tspan><tspan x="90" dy="17.5">to develop an EKG</tspan><tspan x="90" dy="17.5">using the Use Case</tspan><tspan x="90" dy="17.5">Tree.</tspan></text>
     </a>
-    <a href="https://ekgf.org/catalog/use-case/client-360/" aria-label="Capability Components">
+    <a href="https://ekgf.org/catalog/" aria-label="Capability Components">
       <rect x="180" y="40" width="180" height="180"/>
       <text x="270" y="84.0" class="quadrant-title" fill="#484848" font-size="20" font-weight="700" letter-spacing="-.5" stroke="none"><tspan x="270" dy="0">Capability</tspan><tspan x="270" dy="28">Components</tspan></text>
       <text x="270" y="140.0" class="quadrant-description" fill="#71717a" font-size="14" font-weight="400" stroke="none"><tspan x="270" dy="0">Reusable capability</tspan><tspan x="270" dy="17.5">components and</tspan><tspan x="270" dy="17.5">patterns for your</tspan><tspan x="270" dy="17.5">EKG.</tspan></text>

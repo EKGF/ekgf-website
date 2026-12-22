@@ -43,7 +43,7 @@ For the authoritative definition and guidance on EKG, start with
   [Principles](https://ekgf.org/principles/principle/#10-principles),
   [Method](https://ekgf.org/method/),
   [Maturity Model](https://ekgf.org/maturity/),
-  [Catalog](https://ekgf.org/catalog/use-case/client-360/), and
+  [Catalog](https://ekgf.org/catalog/), and
   [DPROD](https://ekgf.org/dprod/)
 
 ### EKG Platform Task Force (EKGPTF) (standards track)
