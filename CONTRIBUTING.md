@@ -58,7 +58,7 @@ fix(navigation): resolve menu toggle bug on mobile
 docs(readme): update installation instructions
 refactor(api): simplify error handling logic
 perf(images): lazy load hero section images
-build(deps): bump the grapharch pin
+build(deps): bump the actions/checkout version
 ci(github): add conventional commits check to PR workflow
 
 # With scope
