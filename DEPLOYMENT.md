@@ -7,7 +7,7 @@ it does not deploy anything itself.
 
 1. `EKGF/ekgf.github.io` runs its `Pages` workflow.
 2. It checks out this repository's `main` and builds the apex with
-   GraphArch (`publication build-site` using `.grapharch/apex.ttl`).
+   GraphArch (`grapharch build`, which finds `.grapharch/project.ttl`).
 3. It adds its own root files (`robots.txt`, `favicon.ico`, the Google
    Search Console verification file), runs
    `scripts/test_apex_preview.py` against the output, and deploys to
@@ -30,7 +30,7 @@ it does not deploy anything itself.
 
 ## Files the publisher depends on
 
-Keep these paths stable: `publication/`, `.grapharch/apex.ttl` and
+Keep these paths stable: `publication/`, `.grapharch/project.ttl` and
 `scripts/test_apex_preview.py`.
 
 ## CI in this repository

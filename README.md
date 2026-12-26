@@ -7,7 +7,7 @@ Pages.
 ## Layout
 
 - `publication/` - the Markdown pages and assets of the site
-- `.grapharch/apex.ttl` - the GraphArch publication definition
+- `.grapharch/project.ttl` - the GraphArch publication definition
   (project `urn:ekgf:apex`, target `urn:ekgf:apex:site`)
 - `scripts/test_apex_preview.py` - checks a built site (routes,
   navigation, core content)
