@@ -19,7 +19,7 @@
     ga:profile <urn:ekgf:apex:profile> ;
     ga:renderer ga:WebsiteRenderer ;
     ga:destination "site" ;
-    ga:thisVersion <https://ekgf.org/> .
+    ga:publicationUrl <https://ekgf.org/> .
 
 <urn:ekgf:apex:scope> a ga:Scope .
 
