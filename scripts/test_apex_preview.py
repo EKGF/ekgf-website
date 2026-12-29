@@ -38,7 +38,7 @@ def main():
 
     assert 'class="theme-repository ekgf-site"' in home
     assert 'content="https://ekgf.org/ontology/grapharch#EkgfSiteTheme"' in home
-    assert re.search(r'<div class="repository-topbar"><a class="brand-identity"[^>]*><img src="brand/mark-[0-9a-f]+\.svg"', home)
+    assert re.search(r'<div class="repository-topbar">(?:<div class="family-brand">)?<a class="brand-identity"[^>]*><img src="brand/mark-[0-9a-f]+\.svg"', home)
     assert re.search(r'class="identity-marks"><a class="identity-mark" href="https://www.omg.org/"', home)
     assert "project-section-features" in home
     assert "project-section-testimonials" in home
