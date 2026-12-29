@@ -1,6 +1,5 @@
 @prefix ga: <https://ekgf.org/ontology/grapharch#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
 
 <urn:ekgf:apex> a ga:Project ;
     dct:title "EKGF" ;
@@ -32,6 +31,4 @@
     ga:headerSourceLink <https://github.com/EKGF> ;
     ga:favicon "assets/favicon.png" .
 
-# Family "Method", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
-<https://github.com/EKGF/ekgf-website> a artgov:Repository ;
-    artgov:inFamily <urn:uuid:dbac5496-b145-41ca-8162-6e95a912ec6f> .
+# States no family: this is the EKGF's own website, which the menu of EKGF projects does not list.
